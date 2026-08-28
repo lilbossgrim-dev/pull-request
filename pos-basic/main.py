@@ -1,3 +1,4 @@
+# importing the files into the main file so that they function correctly
 from product import Product
 from sale import Sale
 from inventory import Inventory
@@ -5,13 +6,26 @@ from ticket import Ticket
 from welcome import Welcome
 from github import Github
 from red import RedSocial
+from animation import Animation
+from qr import Qr
+from proveedor import Proveedor
 
 
 # create inventory
 inventory = Inventory()
 
 
-#create welcome user
+# create the proveedor
+proveedor = Proveedor("Bimbo")
+proveedor.proveedor_store()
+
+
+# create animation
+animation = Animation("Opening Store...")
+animation.show_animation()
+
+
+# create welcome user
 welcome = Welcome("Welcome to StorePython")
 welcome.welcome_user()
 
@@ -60,16 +74,26 @@ ticket1.show_ticket()
 ticket2.show_ticket()
 
 
-#farewell user
+# farewell user
 farewell = Welcome("Thanks for shopping at StorePython")
 farewell.farewell_user()
 
 
-#create red social
+# create red social
 red_social = RedSocial("HyBridge Facebook")
 red_social.show_redsocial()
 
 
-#create my github
+# create my github
 mygithub = Github("https://github.com/lilbossgrim-dev")
 mygithub.show_mygithub()
+
+
+# create farewell_animation
+farewell_animation = Animation("Closing Store...")
+farewell_animation.farewell_animation()
+
+
+# create qr
+qr = Qr("qr")
+qr.show_qr()
